@@ -1,0 +1,64 @@
+# 仅用于独立交付仓库。审核许可、提交与清单摘要后手工执行。
+name: Atlas Pages
+'on':
+  workflow_dispatch:
+    inputs:
+      inventory_sha256:
+        description: 从独立审核记录取得的 inventory.json SHA-256
+        type: string
+        required: true
+      reviewed:
+        description: 已复核并获准公开本版本的站点、数据、署名和许可
+        type: boolean
+        required: true
+        default: false
+permissions: {}
+concurrency:
+  group: atlas-pages
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: 仅接受默认分支和已确认的公开范围
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          REVIEWED: ${{ inputs.reviewed }}
+        run: |
+          set -euo pipefail
+          test "$GITHUB_EVENT_NAME" = workflow_dispatch
+          test "$GITHUB_REF" = "refs/heads/$DEFAULT_BRANCH"
+          test "$REVIEWED" = true
+      - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+      - name: 先按批准摘要核对仓库内容，再核对分片与页面
+        env:
+          EXPECTED: ${{ inputs.inventory_sha256 }}
+        run: |
+          set -euo pipefail
+          [[ "$EXPECTED" =~ ^[0-9a-f]{64}$ ]]
+          echo "$EXPECTED  inventory.json" | sha256sum --check --strict -
+          python3 -I -c 'import hashlib,json,pathlib; p=pathlib.Path("verify.py"); assert not p.is_symlink() and hashlib.sha256(p.read_bytes()).hexdigest()==json.loads(pathlib.Path("inventory.json").read_bytes())["files"]["verify.py"]["sha256"]'
+          python3 -I verify.py --expected "$EXPECTED" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: site/
+          include-hidden-files: false
+  deploy:
+    needs: verify
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - id: publish
+        uses: actions/deploy-pages@cd2ce8fcbc39b97be8ca5fce6e763baed58fa128 # v5.0.0
