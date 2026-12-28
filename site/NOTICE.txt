@@ -8,8 +8,8 @@ reordering, grouping by location or ASN and compression. No endorsement. No warr
 转载、分享改编数据时请保留署名、原始来源、修改说明及相同许可。此授权不包含第三方在线服务或导入文件。
 
 DB-IP City Lite | 2026-12 | https://download.db-ip.com/free/dbip-city-lite-2026-12.csv.gz | SHA-256 2abbd3e236894e0ac2e4c618da9a9eb107409a9a672dc6cdb23537bb08882584
-IPLocate Country | 2026-12-24T04:12:58Z | https://media.githubusercontent.com/media/iplocate/ip-address-databases/a7dbec37c5b3c045f51ad8971e1e28f255c2f29e/ip-to-country/ip-to-country.csv.zip | SHA-256 30644c66997e9e03decdf99fca5e1dfffba90e846646174a36a3c1685d70eefc
-IPLocate ASN | 2026-12-24T04:12:58Z | https://media.githubusercontent.com/media/iplocate/ip-address-databases/a7dbec37c5b3c045f51ad8971e1e28f255c2f29e/ip-to-asn/ip-to-asn.csv.zip | SHA-256 90da9cf9fa03206d117303529a8efac2eed643fe30cca2853f9feb3a9286e403
+IPLocate Country | 2026-12-27T04:12:44Z | https://media.githubusercontent.com/media/iplocate/ip-address-databases/571e86c2bf4b61b7b1e13a18a8d263e1f95f4ece/ip-to-country/ip-to-country.csv.zip | SHA-256 ffeb9f3d9c3bae9acdfdcbb20d50fc2ded6eec41ce57cde7b5d7493425deab06
+IPLocate ASN | 2026-12-27T04:12:44Z | https://media.githubusercontent.com/media/iplocate/ip-address-databases/571e86c2bf4b61b7b1e13a18a8d263e1f95f4ece/ip-to-asn/ip-to-asn.csv.zip | SHA-256 21779dc9c8dc848c44158bbf36d53e3dfeee2047d91263eb095190a46609dac1
 DB-IP Country Lite | 2026-12 | https://download.db-ip.com/free/dbip-country-lite-2026-12.csv.gz | SHA-256 903c1c7f052b5a42683c5b81190b4017a1f6356de6950fe7ef6218960684792d
 DB-IP ASN Lite | 2026-12 | https://download.db-ip.com/free/dbip-asn-lite-2026-12.csv.gz | SHA-256 a376057e9bccfdce28dc9e64e9912a5a12d0bc56ef1989eddcbcb9056b940be1
 
