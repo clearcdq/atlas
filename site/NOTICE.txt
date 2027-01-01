@@ -7,18 +7,18 @@ The adapted address data is shared under CC BY-SA 4.0. Changes: field selection,
 reordering, grouping by location or ASN and compression. No endorsement. No warranties of accuracy or coverage.
 转载、分享改编数据时请保留署名、原始来源、修改说明及相同许可。此授权不包含第三方在线服务或导入文件。
 
-DB-IP City Lite | 2026-12 | https://download.db-ip.com/free/dbip-city-lite-2026-12.csv.gz | SHA-256 2abbd3e236894e0ac2e4c618da9a9eb107409a9a672dc6cdb23537bb08882584
-IPLocate Country | 2026-12-27T04:12:44Z | https://media.githubusercontent.com/media/iplocate/ip-address-databases/571e86c2bf4b61b7b1e13a18a8d263e1f95f4ece/ip-to-country/ip-to-country.csv.zip | SHA-256 ffeb9f3d9c3bae9acdfdcbb20d50fc2ded6eec41ce57cde7b5d7493425deab06
-IPLocate ASN | 2026-12-27T04:12:44Z | https://media.githubusercontent.com/media/iplocate/ip-address-databases/571e86c2bf4b61b7b1e13a18a8d263e1f95f4ece/ip-to-asn/ip-to-asn.csv.zip | SHA-256 21779dc9c8dc848c44158bbf36d53e3dfeee2047d91263eb095190a46609dac1
-DB-IP Country Lite | 2026-12 | https://download.db-ip.com/free/dbip-country-lite-2026-12.csv.gz | SHA-256 903c1c7f052b5a42683c5b81190b4017a1f6356de6950fe7ef6218960684792d
-DB-IP ASN Lite | 2026-12 | https://download.db-ip.com/free/dbip-asn-lite-2026-12.csv.gz | SHA-256 a376057e9bccfdce28dc9e64e9912a5a12d0bc56ef1989eddcbcb9056b940be1
+DB-IP City Lite | 2027-01 | https://download.db-ip.com/free/dbip-city-lite-2027-01.csv.gz | SHA-256 cc828d3e48efab572e1ac5eb747496702104242a812fa360fdbe2b29bab96af5
+IPLocate Country | 2027-01-01T04:12:56Z | https://media.githubusercontent.com/media/iplocate/ip-address-databases/a81ced40c356cccaa3b6addca0589472ad188562/ip-to-country/ip-to-country.csv.zip | SHA-256 807e54a280a013c46fe59584520ac543d87e720596fd893cd9b46a41916e240a
+IPLocate ASN | 2027-01-01T04:12:56Z | https://media.githubusercontent.com/media/iplocate/ip-address-databases/a81ced40c356cccaa3b6addca0589472ad188562/ip-to-asn/ip-to-asn.csv.zip | SHA-256 aac871ed4b7d4d39e0ea5f373fd06ccea43ae4fc99548fc164ed1d3b77f432d1
+DB-IP Country Lite | 2027-01 | https://download.db-ip.com/free/dbip-country-lite-2027-01.csv.gz | SHA-256 32c5e232f1a27a68f27dfb6695aa20402ab1291ca4fd2eff36572b31e72820a3
+DB-IP ASN Lite | 2027-01 | https://download.db-ip.com/free/dbip-asn-lite-2027-01.csv.gz | SHA-256 3402ef90c4f40c735b7ebf5759617b61ca0e9646677ca3f7a44d9d702d4549a5
 
 中文地区名称 / Chinese country and territory labels
 CLDR 48 | commit acd6d88ae493633240e19a87a721076a8a75c310
 https://github.com/unicode-org/cldr/blob/acd6d88ae493633240e19a87a721076a8a75c310/common/main/zh.xml
 CLDR XML SHA-256 b1ef8bcadcf19fa8914d9ba812a7bcec124c72fecbf4acea02e4c8bd2fe51866
 CLDR LICENSE SHA-256 b4c0ae8ef04f7059f96ce5bbe0467f9fe6f6d81bbe13517701dfeb961fb4d0b6
-Approved generated dictionary SHA-256 43cd2879963add49194d70517b23ab8374f79c43d726f0fd44f43165a0e92f6a
+Approved generated dictionary SHA-256 7373c47a814d35a45277c245723c487fec47a297679389ddee0974196ab29e76
 中文名称从上述固定生成字典重新取值，四项 Atlas 项目用语独立保留，PS 中文未知。
 本次只替换中文标签及来源身份，保留国家原名、原始地址数据、版本和分片引用。
 修改包括重新取值、替换来源元数据及映射摘要，地址地理记录未修改。
