@@ -1,0 +1,1 @@
+self.onmessage=({data:{pattern:e,flags:t,text:n}})=>{try{let r=new RegExp(e,t.includes(`g`)?t:t+`g`),i=[],a=0;for(let e of n.matchAll(r)){let t=[String(e.index),e[0],JSON.stringify(e.slice(1))];if(a+=t.join(``).length,i.length>=2e3||a>1e6)throw Error(`匹配超过 2,000 条或 100 万字符，请缩小范围。`);i.push(t)}self.postMessage({rows:i})}catch(e){self.postMessage({error:e.message})}};

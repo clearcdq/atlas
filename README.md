@@ -1,6 +1,6 @@
 # Atlas 网络地址库
 
-[**打开 Atlas**](https://clearcdq.github.io/atlas/) · [IP 与 ASN](https://clearcdq.github.io/atlas/#/ip) · [域名解析](https://clearcdq.github.io/atlas/#/dns) · [批量查询](https://clearcdq.github.io/atlas/#/batch) · [数据质量](https://clearcdq.github.io/atlas/#/quality)
+[**打开 Atlas**](https://clearcdq.github.io/atlas/) · [站长工具](https://clearcdq.github.io/atlas/#/webmaster) · [IP 与 ASN](https://clearcdq.github.io/atlas/#/ip) · [域名解析](https://clearcdq.github.io/atlas/#/dns) · [批量查询](https://clearcdq.github.io/atlas/#/batch) · [数据质量](https://clearcdq.github.io/atlas/#/quality)
 
 Atlas 是一个中文双栈地址查询与下载工具。静态网站运行在 GitHub Pages，浏览器按需读取带 SHA-256 摘要的分片。地理数据为估算，网络名称、登记信息、路由起源和 ISP 品牌的含义不同。两家来源不一致时分别显示。
 
@@ -9,6 +9,7 @@ Atlas 是一个中文双栈地址查询与下载工具。静态网站运行在 G
 | 我想了解 | 可以这样操作 |
 | --- | --- |
 | 地址或 AS 号对应哪个网络 | 在 [IP 与 ASN 查询](https://clearcdq.github.io/atlas/#/ip)输入 IPv4、IPv6 或 AS 号。单个 AS 号可预览和下载前缀。公网 IP 可主动点选 IPLocate 实时对照。 |
+| 如何处理文本或开发数据 | [站长工具](https://clearcdq.github.io/atlas/#/webmaster)按九类展示 97 个工具入口，支持多关键词或原编号检索、星标收藏、示例和结果下载。可以从 [JSON 校验](https://clearcdq.github.io/atlas/#/webmaster/json)、[CSV 转换](https://clearcdq.github.io/atlas/#/webmaster/csv)、[IP 转换](https://clearcdq.github.io/atlas/#/webmaster/convert)和[地址段聚合](https://clearcdq.github.io/atlas/#/webmaster/ranges)开始。 |
 | 一个域名解析到了哪里 | 在[域名解析](https://clearcdq.github.io/atlas/#/dns)输入 example.com，选择 Google、Cloudflare 或两者对照。查看各地址地理估算、TTL 和别名。记录面板支持 A、AAAA、CNAME、MX、NS、SOA、TXT、CAA、PTR，可粘贴 JSON 或逐次同意后在线查询。 |
 | 一组地址哪些有冲突 | [批量 IP 查询](https://clearcdq.github.io/atlas/#/batch)支持粘贴或导入 TXT、CSV，最多 1,000 行、5 MiB。先预估分片流量，再执行。可查看失败、重复、冲突，导出 CSV 或 JSON。 |
 | 怎样精确比较网段 | 使用[子网计算器](https://clearcdq.github.io/atlas/#/tools)或[地址集合运算](https://clearcdq.github.io/atlas/#/sets)。支持合并、求交、排除及自定义配方。国家与 ASN 来源工具分开计算，并核对配方与版本。 |
@@ -16,6 +17,12 @@ Atlas 是一个中文双栈地址查询与下载工具。静态网站运行在 G
 | 如何查云厂商或运营商 | [云与网络服务](https://clearcdq.github.io/atlas/#/cloud)和[运营商与教育网](https://clearcdq.github.io/atlas/#/isp)列出 Atlas 选取的 ASN。点选单号下载。目录只作导航，未认证经营关系，不提供整组导出。 |
 | 如何核对官方服务清单 | [官方服务清单](https://clearcdq.github.io/atlas/#/cloud/official)提供八个入口，支持指定来源直读或本机导入。AWS、Atlassian 支持用户自备两版文件对照。清单导出未开放。 |
 | 怎么看更新与纠错 | [数据质量](https://clearcdq.github.io/atlas/#/quality)显示版本变化、覆盖和缺口。[来源与许可](https://clearcdq.github.io/atlas/#/sources)列出日期和摘要，可保存纠错草稿。历史和运行报告须由使用者提供。 |
+
+## 站长工具
+
+在目录按 `/` 聚焦搜索框，输入关键词后回车打开第一项。点击星标可在当前浏览器收藏工具。页面只保存主动收藏的工具编号，输入和结果不写入收藏或网址。移动端从“更多分类”选择类别，长表格可以横向滑动。
+
+“原站对照”列出 162 个历史入口的去向及功能差异。相似操作共享页面。地区 DNS 需要自备表格，Gzip、HTTP、死链和备案工具分析自带记录。WebSocket 工具处理日志，定时刷新只生成复查清单。在线 IP 与 DNS 查询使用 Atlas 原有入口。开源库及词典的许可见站长工具页底部。
 
 ## 数据和许可
 
@@ -43,4 +50,4 @@ python -I -B -X utf8 verify.py
 python -m http.server 8080 --bind 127.0.0.1 --directory site
 ~~~
 
-[Atlas Pages 工作流](.github/workflows/pages.yml)在默认分支手动启动。核对获准的 [inventory.json](inventory.json) SHA-256 和许可后，仅部署站点目录。需要回退时，通过新提交恢复[上一生产版](https://github.com/clearcdq/atlas/commit/8934bbbfd07f6f32f033e017b81d9dfbea741d25)完整文件集，核对对应清单并重新部署。
+[Atlas Pages 工作流](.github/workflows/pages.yml)在默认分支手动启动。核对获准的 [inventory.json](inventory.json) SHA-256 和许可后，仅部署站点目录。需要回退时，通过新提交恢复[上一生产版](https://github.com/clearcdq/atlas/commit/b6c13da8535aac35d93d65ec8cd59f1cfd97e0ad)完整文件集，核对对应清单并重新部署。
