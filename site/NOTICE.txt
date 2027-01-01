@@ -14,16 +14,22 @@ DB-IP Country Lite | 2026-12 | https://download.db-ip.com/free/dbip-country-lite
 DB-IP ASN Lite | 2026-12 | https://download.db-ip.com/free/dbip-asn-lite-2026-12.csv.gz | SHA-256 a376057e9bccfdce28dc9e64e9912a5a12d0bc56ef1989eddcbcb9056b940be1
 
 中文地区名称 / Chinese country and territory labels
-UNTERM https://conferences.unite.un.org/unterm/country/downloadfile?targetLanguage=zh
-UNGEGN / UNTERM https://unstats.un.org/unsd/ungegn/working_groups/Country_Names.cshtml
-ICU 78.3 / CLDR https://cldr.unicode.org/ — https://www.unicode.org/license.txt
-部分名称采用 Atlas 中文显示约定。原名及每项依据见站点“来源与许可”。
+CLDR 48 | commit acd6d88ae493633240e19a87a721076a8a75c310
+https://github.com/unicode-org/cldr/blob/acd6d88ae493633240e19a87a721076a8a75c310/common/main/zh.xml
+CLDR XML SHA-256 b1ef8bcadcf19fa8914d9ba812a7bcec124c72fecbf4acea02e4c8bd2fe51866
+CLDR LICENSE SHA-256 b4c0ae8ef04f7059f96ce5bbe0467f9fe6f6d81bbe13517701dfeb961fb4d0b6
+Approved generated dictionary SHA-256 43cd2879963add49194d70517b23ab8374f79c43d726f0fd44f43165a0e92f6a
+中文名称从上述固定生成字典重新取值，四项 Atlas 项目用语独立保留，PS 中文未知。
+本次只替换中文标签及来源身份，保留国家原名、原始地址数据、版本和分片引用。
+修改包括重新取值、替换来源元数据及映射摘要，地址地理记录未修改。
+
+Copyright © 1991-2025 Unicode, Inc.
 
 UNICODE LICENSE V3
 
 COPYRIGHT AND PERMISSION NOTICE
 
-Copyright © 1991-2026 Unicode, Inc.
+Copyright © 2004-2025 Unicode, Inc.
 
 NOTICE TO USER: Carefully read the following legal agreement. BY
 DOWNLOADING, INSTALLING, COPYING OR OTHERWISE USING DATA FILES, AND/OR
@@ -58,6 +64,8 @@ Except as contained in this notice, the name of a copyright holder shall
 not be used in advertising or otherwise to promote the sale, use or other
 dealings in these Data Files or Software without prior written
 authorization of the copyright holder.
+
+SPDX-License-Identifier: Unicode-3.0
 
 第三方前端组件 / Third-party notices
 
