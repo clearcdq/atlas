@@ -11,7 +11,7 @@ Atlas 是一个中文双栈地址查询与下载工具。静态网站运行在 G
 | 地址或 AS 号对应哪个网络 | 在 [IP 与 ASN 查询](https://clearcdq.github.io/atlas/#/ip)输入 IPv4、IPv6 或 AS 号。单个 AS 号可预览和下载前缀。公网 IP 可主动点选 IPLocate 实时对照。 |
 | 如何处理文本或开发数据 | [站长工具](https://clearcdq.github.io/atlas/#/webmaster)按九类展示 97 个工具入口，支持多关键词或原编号检索、星标收藏、示例和结果下载。可以从 [JSON 校验](https://clearcdq.github.io/atlas/#/webmaster/json)、[CSV 转换](https://clearcdq.github.io/atlas/#/webmaster/csv)、[IP 转换](https://clearcdq.github.io/atlas/#/webmaster/convert)和[地址段聚合](https://clearcdq.github.io/atlas/#/webmaster/ranges)开始。 |
 | 一个域名解析到了哪里 | 在[域名解析](https://clearcdq.github.io/atlas/#/dns)输入 example.com，可选 Google、Cloudflare、阿里公共 DNS（实验性）、Quad9 无威胁拦截版、Control D 无过滤版。双栈最多同时对照三家。查看各地址地理估算、TTL 和别名。记录面板支持 A、AAAA、CNAME、MX、NS、SOA、TXT、CAA、PTR，可粘贴 JSON 或逐次同意后使用前三家在线查询。 |
-| 如何查看各地连接质量 | 在[网络诊断](https://clearcdq.github.io/atlas/#/diagnostics)查看 Ping、TCPing 和 HTTP 记录，按地址族、节点或地区筛选，查看趋势、地图和导出。演示数据为合成样本。「在线实测」只检查 Atlas。点击开始后，Ping 和 TCPing 443 使用 [Globalping](https://globalping.io/terms) 匿名额度，参数和结果公开，服务可见请求 IP。HTTP 由浏览器直接读取正式首页。其他业务使用授权 JSON 导入。 |
+| 如何查看各地连接质量 | 在[网络诊断](https://clearcdq.github.io/atlas/#/diagnostics)输入单个已获授权的公网域名或 IPv4/IPv6，点击后使用 [Globalping](https://globalping.io/terms) 匿名额度检查 Ping、TCPing 443 或 HTTPS 根路径，测量参数和结果公开，服务可见出口 IP。仅查看本页会话记录，可复测、导出。 |
 | 一组地址哪些有冲突 | [批量 IP 查询](https://clearcdq.github.io/atlas/#/batch)支持粘贴或导入 TXT、CSV，最多 1,000 行、5 MiB。先预估分片流量，再执行。可查看失败、重复、冲突，导出 CSV 或 JSON。 |
 | 怎样精确比较网段 | 使用[子网计算器](https://clearcdq.github.io/atlas/#/tools)或[地址集合运算](https://clearcdq.github.io/atlas/#/sets)。支持合并、求交、排除及自定义配方。国家与 ASN 来源工具分开计算，并核对配方与版本。 |
 | 怎样下载某地的网段 | 在[国家与地区](https://clearcdq.github.io/atlas/#/world)查代码、中文和原名，或在[中国省市](https://clearcdq.github.io/atlas/#/china)按省份、城市和原文筛选。普通下载为 ZIP，包含地址文件、完整 NOTICE 和来源说明，可选择包内 gzip 压缩。 |
@@ -51,4 +51,4 @@ python -I -B -X utf8 verify.py
 python -m http.server 8080 --bind 127.0.0.1 --directory site
 ~~~
 
-[Atlas Pages 工作流](.github/workflows/pages.yml)在默认分支手动启动。核对获准的 [inventory.json](inventory.json) SHA-256 和许可后，仅部署站点目录。需要回退时，通过新提交恢复[上一生产版](https://github.com/clearcdq/atlas/commit/2887742447dcee7b23feaf8112f6f80e307a2d9d)完整文件集，核对对应清单并重新部署。
+[Atlas Pages 工作流](.github/workflows/pages.yml)在默认分支手动启动。核对获准的 [inventory.json](inventory.json) SHA-256 和许可后，仅部署站点目录。需要回退时，通过新提交恢复[上一生产版](https://github.com/clearcdq/atlas/commit/73b460a843eea58d90bc09568b5d5148b3ed9883)完整文件集，核对对应清单并重新部署。
